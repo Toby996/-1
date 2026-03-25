@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+artifacts/
+video_downloader.exe
+logs/
+*.db

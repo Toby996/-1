@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Downloader Ops"
+  short_description: "Maintain parser, scheduler, tg flow, and release build"
+  default_prompt: "Maintain and release the desktop video downloader project with tests and executable packaging."
